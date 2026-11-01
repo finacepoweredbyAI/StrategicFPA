@@ -3,103 +3,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Puneet Bajaj | Finance Leader – FP&A, Planning Systems & AI-Enabled Finance</title>
-<meta name="description" content="Finance leader with 19+ years in global FP&A, planning systems and AI/ML forecasting. Open to senior finance leadership opportunities.">
+<title>Puneet Bajaj | Finance Transformation & Analytics Lead – Digital Finance, BI & AI/ML Forecasting</title>
+<meta name="description" content="Finance transformation and analytics lead with 19+ years at Agilent Technologies and American Express: CFO reporting, planning systems (Oracle Essbase, HFM), Microsoft Fabric and Snowflake data products, and AI/ML orders and revenue forecasting.">
 <script src="https://cdn.tailwindcss.com"></script>
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 <script>
-tailwind.config={theme:{extend:{colors:{ink:'#070b14',panel:'#0e1626',line:'#1f2a3d',cy:'#22d3ee',em:'#34d399',am:'#fbbf24'}}}}
+tailwind.config={theme:{extend:{colors:{ink:'#1F2A44',slate:'#5A6782',paper:'#F5F7FB',mist:'#EDF1F8',line:'#E1E6EF',cy:'#5B6CD6',cyd:'#3A47A8',em:'#3F8C78',am:'#B86E24',rose:'#C04B67'},fontFamily:{sans:['"Public Sans"','system-ui','sans-serif'],display:['"Schibsted Grotesk"','"Public Sans"','sans-serif']}}}}
 </script>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
-body{font-family:'Inter',sans-serif;background:#070b14;color:#e5e7eb}
-.mono{font-family:'JetBrains Mono',monospace}
-.panel{background:linear-gradient(180deg,rgba(17,26,43,.85),rgba(12,19,33,.85));border:1px solid #1f2a3d;border-radius:1.25rem}
-.grad{background:linear-gradient(90deg,#22d3ee,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
-.reveal{opacity:0;transform:translateY(24px);transition:all .7s cubic-bezier(.2,.7,.2,1)}
-.reveal.in{opacity:1;transform:none}
-.tab{padding:.6rem 1rem;border-radius:.75rem;font-size:.85rem;font-weight:600;color:#9ca3af;border:1px solid transparent;cursor:pointer;transition:.2s}
-.tab:hover{color:#fff}
-.tab.active{background:rgba(34,211,238,.12);color:#22d3ee;border-color:rgba(34,211,238,.4)}
-.chip{padding:.4rem .8rem;border-radius:999px;font-size:.75rem;border:1px solid #2a3750;color:#cbd5e1;cursor:pointer;transition:.2s;background:#0b1220}
-.chip:hover,.chip.active{border-color:#22d3ee;color:#22d3ee;background:rgba(34,211,238,.08)}
-input[type=range]{accent-color:#22d3ee;width:100%}
-.grid-bg{background-image:linear-gradient(rgba(34,211,238,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.04) 1px,transparent 1px);background-size:44px 44px}
-.msg-user{background:#0e7490;color:#fff;border-radius:1rem 1rem .25rem 1rem}
-.msg-bot{background:#111c30;border:1px solid #1f2a3d;border-radius:1rem 1rem 1rem .25rem}
+@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap');
+:root{--paper:#F5F7FB;--mist:#EDF1F8;--card:#FFFFFF;--ink:#1F2A44;--slate:#5A6782;--line:#E1E6EF;--peri:#5B6CD6;--peri-tint:#E4E8FB;--peri-deep:#3A47A8;--sage:#4E9A86;--sage-tint:#DFF1EA;--apri:#D9893B;--apri-tint:#FCEBD8;--rose:#D0607A;--rose-tint:#FBE3E8}
+html{background:var(--paper)}
+body{font-family:'Public Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:16px}
+h1,h2,h3,.font-extrabold{font-family:'Schibsted Grotesk','Public Sans',sans-serif;letter-spacing:-.01em}
+h1{letter-spacing:-.02em}
+.mono{font-family:'Public Sans',system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.font-extrabold,.text-2xl,.text-3xl,.text-4xl{font-variant-numeric:tabular-nums}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(31,42,68,.04)}
+.grad{color:var(--peri-deep);background:none}
+.reveal{opacity:1;transform:none}
+.tab{padding:.6rem 1rem;border-radius:.75rem;font-size:.85rem;font-weight:600;color:var(--slate);border:1px solid var(--line);background:var(--card);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.tab:hover{color:var(--ink);border-color:#C9D1E0}
+.tab.active{background:var(--peri-tint);color:var(--peri-deep);border-color:#B9C2F0}
+.chip{padding:.4rem .8rem;border-radius:999px;font-size:.75rem;border:1px solid var(--line);color:var(--slate);cursor:pointer;transition:background .15s,color .15s,border-color .15s;background:var(--card)}
+.chip:hover,.chip.active{border-color:#B9C2F0;color:var(--peri-deep);background:var(--peri-tint)}
+input[type=range]{accent-color:var(--peri);width:100%}
+input[type=text],#chatIn{color:var(--ink)}
+.msg-user{background:var(--peri);color:#fff;border-radius:1rem 1rem .25rem 1rem}
+.msg-bot{background:var(--paper);border:1px solid var(--line);color:var(--ink);border-radius:1rem 1rem 1rem .25rem}
 .dot{animation:blink 1s infinite}
 @keyframes blink{50%{opacity:.2}}
-::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:#1f2a3d;border-radius:8px}
+.tab{position:relative;transition:background .15s,color .15s,border-color .15s,transform .15s,box-shadow .15s}
+.tab:not(.active):hover{transform:translateY(-2px);border-color:#9AA6EA;color:var(--peri-deep);box-shadow:0 6px 14px rgba(91,108,214,.14)}
+.tab:active{transform:translateY(0)}
+@keyframes tabNudge{0%,100%{transform:none;box-shadow:0 0 0 0 rgba(91,108,214,0);border-color:var(--line)}35%{transform:translateY(-3px);box-shadow:0 0 0 6px rgba(91,108,214,.18);border-color:#9AA6EA;color:var(--peri-deep)}}
+.tab.nudge{animation:tabNudge 1.3s ease-in-out}
+@keyframes tapHint{0%,60%,100%{transform:translate(0,0) scale(1)}30%{transform:translate(2px,2px) scale(.88)}}
+#tabHint svg{animation:tapHint 1.6s ease-in-out infinite;transform-origin:30% 30%}
+#tabHint{transition:opacity .3s,height .3s,margin .3s}
+#tabHint.gone{opacity:0;height:0;margin:0;overflow:hidden}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--peri);outline-offset:2px}
+::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:#CBD3E1;border-radius:8px}
 details summary{cursor:pointer;list-style:none}
 details summary::-webkit-details-marker{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{nav,.no-print{display:none}}
 </style>
 </head>
-<body class="antialiased selection:bg-cyan-400 selection:text-black">
+<body class="antialiased selection:bg-[#E4E8FB] selection:text-ink">
 
 <!-- NAV -->
-<nav class="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-ink/80 border-b border-line">
+<nav class="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-white/90 border-b border-line">
   <div class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between">
     <a href="#top" class="flex items-center gap-3">
-      <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-cy to-em text-black font-extrabold flex items-center justify-center text-sm">PB</div>
-      <div class="leading-tight"><div class="font-bold text-white text-sm">Puneet Bajaj</div><div class="text-[11px] text-gray-400">FP&A · Planning Systems · AI in Finance</div></div>
+      <div class="w-9 h-9 rounded-lg bg-cy text-white font-extrabold flex items-center justify-center text-sm">PB</div>
+      <div class="leading-tight"><div class="font-bold text-ink text-sm">Puneet Bajaj</div><div class="hidden sm:block text-[11px] text-slate">Finance Transformation · BI · AI/ML Forecasting</div></div>
     </a>
-    <div class="hidden lg:flex items-center gap-7 text-sm text-gray-300">
-      <a href="#value" class="hover:text-cy">Value I Bring</a>
-      <a href="#lab" class="hover:text-cy">Interactive Lab</a>
-      <a href="#skills" class="hover:text-cy">Skills</a>
-      <a href="#journey" class="hover:text-cy">Experience</a>
-      <a href="#plan" class="hover:text-cy">First 90 Days</a>
-      <a href="#contact" class="hover:text-cy">Contact</a>
+    <div class="hidden lg:flex items-center gap-7 text-sm text-slate">
+      <a href="#value" class="hover:text-cyd">What I Do</a>
+      <a href="#lab" class="hover:text-cyd">Interactive Lab</a>
+      <a href="#skills" class="hover:text-cyd">Skills</a>
+      <a href="#journey" class="hover:text-cyd">Experience</a>
+      <a href="#plan" class="hover:text-cyd">First 90 Days</a>
+      <a href="#contact" class="hover:text-cyd">Contact</a>
     </div>
-    <a href="#contact" class="bg-gradient-to-r from-cy to-em text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 flex items-center gap-2"><i data-lucide="calendar-check" class="w-4 h-4"></i><span class="hidden sm:inline">Let's Talk</span></a>
+    <a href="#contact" class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-xl bg-cy text-white font-bold text-sm leading-none whitespace-nowrap hover:bg-cyd transition"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg><span class="hidden sm:inline">Let's Talk</span></a>
   </div>
 </nav>
 
 <!-- HERO -->
-<header id="top" class="relative pt-28 pb-16 px-5 grid-bg overflow-hidden">
-  <div class="absolute -top-20 left-1/3 w-[520px] h-[520px] bg-cyan-500/10 blur-3xl rounded-full pointer-events-none"></div>
-  <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center relative">
+<header id="top" class="relative pt-28 pb-12 px-5 overflow-hidden">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center relative">
     <div class="lg:col-span-7 space-y-6">
-      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-em/40 bg-em/10 text-em text-xs font-semibold">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-2xl sm:rounded-full border border-em/40 bg-em/10 text-em text-xs font-semibold">
         <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-em opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-em"></span></span>
-        Open to Senior Finance Leadership Roles
+        Open to Finance Transformation, BI & Analytics roles
       </div>
-      <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-white leading-[1.08] tracking-tight">
-        Global FP&amp;A leader delivering <span class="grad">predictable guidance, margin discipline and AI-enabled insight</span> to the CFO.
+      <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-ink leading-[1.08] tracking-tight">
+        I turn finance data into <span class="grad">trusted forecasts, CFO dashboards and AI-driven insight.</span>
       </h1>
-      <p class="text-lg text-gray-300 max-w-2xl leading-relaxed">
-        Two decades of partnering with the CFO and business leaders on guidance, planning and operating margin. I modernize how finance plans, forecasts and reports — strengthening forecast reliability, scaling planning systems, and putting AI-enabled insight in the hands of executives.
+      <p class="text-lg text-slate max-w-2xl leading-relaxed">
+        Finance transformation and analytics lead with 19+ years at Agilent Technologies and American Express. I combine FP&amp;A, management reporting and P&amp;L analysis with hands-on BI, data engineering, automation and AI/ML, building the data products, planning-system structures and dashboards that finance teams and the CFO rely on.
       </p>
       <div class="flex flex-wrap gap-3">
-        <a href="#lab" class="bg-cy text-black font-bold px-6 py-3 rounded-xl text-sm hover:bg-cyan-300 transition flex items-center gap-2 shadow-lg shadow-cyan-500/20">Try the Interactive Lab <i data-lucide="arrow-down" class="w-4 h-4"></i></a>
-        <a href="mailto:bajajpuneetbajaj@gmail.com?subject=Opportunity%20for%20Puneet%20Bajaj" class="panel px-6 py-3 text-sm font-semibold text-white hover:border-cy transition flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-cy"></i> Email Me</a>
-        <button onclick="window.print()" class="no-print panel px-6 py-3 text-sm font-semibold text-white hover:border-cy transition flex items-center gap-2"><i data-lucide="download" class="w-4 h-4 text-cy"></i> Save as PDF</button>
+        <a href="#lab" class="inline-flex items-center justify-center gap-2 h-12 px-6 w-full sm:w-auto rounded-xl bg-cy text-white font-bold text-sm leading-none whitespace-nowrap hover:bg-cyd transition">Try the Interactive Lab <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a href="mailto:bajajpuneetbajaj@gmail.com?subject=Opportunity%20for%20Puneet%20Bajaj" class="panel inline-flex items-center justify-center gap-2 h-12 px-6 w-full sm:w-auto !rounded-xl text-sm font-semibold text-ink leading-none whitespace-nowrap hover:border-cy transition"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-cyd" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Email Me</a>
+        <button onclick="window.print()" class="no-print panel inline-flex items-center justify-center gap-2 h-12 px-6 w-full sm:w-auto !rounded-xl text-sm font-semibold text-ink leading-none whitespace-nowrap hover:border-cy transition"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-cyd" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg> Save as PDF</button>
       </div>
-      <div class="flex flex-wrap gap-2 pt-2 text-xs text-gray-400">
-        <span class="mono text-gray-500 mr-1">Target roles →</span>
-        <span class="chip" style="cursor:default">VP / Director – FP&amp;A</span>
-        <span class="chip" style="cursor:default">Head of Finance Transformation</span>
-        <span class="chip" style="cursor:default">Finance Analytics & AI Lead</span>
-        <span class="chip" style="cursor:default">Planning Systems Lead</span>
+      <div class="flex flex-wrap items-center gap-2 pt-2 text-xs text-slate">
+        <span class="mono text-slate/80 mr-1 w-full sm:w-auto">Roles I'm looking for →</span>
+        <span class="chip" style="cursor:default">Finance Transformation & Analytics Lead</span>
+        <span class="chip" style="cursor:default">Digital Finance / Finance Systems Lead</span>
+        <span class="chip" style="cursor:default">Finance BI & Reporting Lead</span>
+        <span class="chip" style="cursor:default">AI/ML Forecasting & Planning Systems</span>
       </div>
     </div>
 
     <div class="lg:col-span-5">
-      <div class="panel p-6 space-y-5 shadow-2xl shadow-cyan-500/5">
+      <div class="panel p-6 space-y-5">
         <div class="flex items-center justify-between">
-          <div class="text-xs mono text-gray-400">profile.summary</div>
-          <div class="flex gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-red-400/70"></span><span class="w-2.5 h-2.5 rounded-full bg-am/70"></span><span class="w-2.5 h-2.5 rounded-full bg-em/70"></span></div>
+          <div class="text-xs mono text-slate">profile.summary</div>
+          
         </div>
         <div class="grid grid-cols-2 gap-4">
-          <div class="rounded-xl bg-ink/70 border border-line p-4"><div class="text-3xl font-extrabold text-white"><span data-count="19">0</span>+</div><div class="text-xs text-gray-400 mt-1">Years in FP&A, BI & finance systems</div></div>
-          <div class="rounded-xl bg-ink/70 border border-line p-4"><div class="text-3xl font-extrabold text-cy"><span data-count="95">0</span>%+</div><div class="text-xs text-gray-400 mt-1">Forecast accuracy from AI/ML models</div></div>
-          <div class="rounded-xl bg-ink/70 border border-line p-4"><div class="text-3xl font-extrabold text-em"><span data-count="3">0</span>×</div><div class="text-xs text-gray-400 mt-1">Agilent Innovates awards (2019, 2022, 2023)</div></div>
-          <div class="rounded-xl bg-ink/70 border border-line p-4"><div class="text-3xl font-extrabold text-am">CFO</div><div class="text-xs text-gray-400 mt-1">Direct reporting package & guidance owner</div></div>
+          <div class="rounded-xl bg-paper border border-line p-4"><div class="text-3xl font-extrabold text-ink"><span data-count="19">0</span>+</div><div class="text-xs text-slate mt-1">Years in finance, BI & finance systems</div></div>
+          <div class="rounded-xl bg-paper border border-line p-4"><div class="text-3xl font-extrabold text-cyd"><span data-count="95">0</span>%+</div><div class="text-xs text-slate mt-1">Reported accuracy of ML orders & revenue forecasts</div></div>
+          <div class="rounded-xl bg-paper border border-line p-4"><div class="text-3xl font-extrabold text-em"><span data-count="3">0</span>×</div><div class="text-xs text-slate mt-1">Agilent Innovates awards (2019, 2022, 2023)</div></div>
+          <div class="rounded-xl bg-paper border border-line p-4"><div class="text-3xl font-extrabold text-am">CFO</div><div class="text-xs text-slate mt-1">Monthly reporting package & executive dashboards</div></div>
         </div>
-        <div class="text-xs text-gray-400 leading-relaxed border-t border-line pt-4">
-          <span class="text-gray-200 font-semibold">Stack:</span> Hyperion Essbase · Planning Systems · Microsoft Fabric · Power BI (DAX) · Snowflake · SAP S/4HANA CO-PA · Python (XGBoost, LightGBM, SARIMAX, Prophet, LSTM) · GenAI
+        <div class="text-xs text-slate leading-relaxed border-t border-line pt-4">
+          <span class="text-ink font-semibold">Stack:</span> Oracle Hyperion Essbase · Oracle HFM & DRM · Oracle EPM Cloud (PoC) · Microsoft Fabric · Snowflake · Power BI (DAX) · Spotfire · Python (XGBoost, LightGBM, SARIMAX, Prophet, LSTM) · GenAI
         </div>
       </div>
     </div>
@@ -107,49 +120,50 @@ details summary::-webkit-details-marker{display:none}
 </header>
 
 <!-- VALUE -->
-<section id="value" class="py-20 px-5 border-t border-line">
+<section id="value" class="py-16 px-5 border-t border-line">
   <div class="max-w-7xl mx-auto">
     <div class="max-w-3xl mb-12 reveal">
-      <div class="mono text-xs text-cy mb-2">// WHAT I BRING TO YOUR FINANCE TEAM</div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Three ways I make a finance team measurably better</h2>
+      <div class="mono text-xs text-cyd mb-2">WHAT I BRING TO YOUR FINANCE TEAM</div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink">Three ways I make a finance team better</h2>
     </div>
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="panel p-7 reveal space-y-4 hover:border-cy/50 transition">
-        <div class="w-11 h-11 rounded-xl bg-cy/10 text-cy flex items-center justify-center"><i data-lucide="target"></i></div>
-        <h3 class="text-lg font-bold text-white">Forecasts leadership can trust</h3>
-        <p class="text-sm text-gray-400 leading-relaxed">Built AI/ML revenue and orders forecasting (SARIMAX, XGBoost, LightGBM, Prophet, LSTM) delivering 95%+ accuracy, plus a Revenue Control Tower tracking orders, backlog, blocked orders and at-risk deals against guidance.</p>
-        <div class="flex flex-wrap gap-2"><span class="chip">Guidance attainment</span><span class="chip">Risk scoring</span></div>
+    <div class="grid lg:grid-cols-3 gap-6">
+      <div class="panel p-7 reveal flex flex-col gap-4 hover:border-cy/50 transition">
+        <div class="flex items-center gap-3"><div class="w-10 h-10 shrink-0 rounded-xl bg-[#E4E8FB] text-cyd flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-5 h-5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+        <h3 class="text-lg font-bold text-ink leading-snug">Forecasts leadership can trust</h3></div>
+        <p class="text-sm text-slate leading-relaxed">ML predictive models for orders and revenue (SARIMAX, XGBoost, LightGBM, Prophet, LSTM) with reported accuracy above 95%, plus a Revenue Control Tower tracking orders, shipments, backlog, blocked orders and at-risk deals against guidance.</p>
+        <div class="flex flex-wrap gap-2 mt-auto"><span class="chip">Orders & revenue ML</span><span class="chip">Revenue Control Tower</span></div>
       </div>
-      <div class="panel p-7 reveal space-y-4 hover:border-em/50 transition">
-        <div class="w-11 h-11 rounded-xl bg-em/10 text-em flex items-center justify-center"><i data-lucide="workflow"></i></div>
-        <h3 class="text-lg font-bold text-white">Planning architecture that scales</h3>
-        <p class="text-sm text-gray-400 leading-relaxed">Own Hyperion Essbase planning architecture and the CFO Management Reporting Package; run SPR, rolling forecast and LRP cycles; lead the Ignite Finance Transformation program on Microsoft Fabric, OneLake and Snowflake.</p>
-        <div class="flex flex-wrap gap-2"><span class="chip">Essbase</span><span class="chip">Fabric</span><span class="chip">LRP / SPR</span></div>
+      <div class="panel p-7 reveal flex flex-col gap-4 hover:border-em/50 transition">
+        <div class="flex items-center gap-3"><div class="w-10 h-10 shrink-0 rounded-xl bg-[#DFF1EA] text-em flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-5 h-5" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg></div>
+        <h3 class="text-lg font-bold text-ink leading-snug">Finance data & planning systems that scale</h3></div>
+        <p class="text-sm text-slate leading-relaxed">Governed Microsoft Fabric and Snowflake data products for GL, orders, revenue and forecast &amp; plan data, built with IT. I automate Oracle Hyperion Essbase planning applications, manage dimensions, hierarchies and metadata, and support the Ignite Finance Transformation program.</p>
+        <div class="flex flex-wrap gap-2 mt-auto"><span class="chip">Fabric & Snowflake</span><span class="chip">Oracle Essbase</span><span class="chip">Automation</span></div>
       </div>
-      <div class="panel p-7 reveal space-y-4 hover:border-am/50 transition">
-        <div class="w-11 h-11 rounded-xl bg-am/10 text-am flex items-center justify-center"><i data-lucide="bot"></i></div>
-        <h3 class="text-lg font-bold text-white">Self-serve insight with GenAI</h3>
-        <p class="text-sm text-gray-400 leading-relaxed">Created <em>Ask Ana</em>, a natural-language assistant for P&L, gross margin, variance drivers and forecast plans — recognized with an Agilent India Innovates Award — so executives get answers instead of waiting for reports.</p>
-        <div class="flex flex-wrap gap-2"><span class="chip">GenAI</span><span class="chip">NL queries</span></div>
+      <div class="panel p-7 reveal flex flex-col gap-4 hover:border-am/50 transition">
+        <div class="flex items-center gap-3"><div class="w-10 h-10 shrink-0 rounded-xl bg-[#FCEBD8] text-am flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-5 h-5" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></div>
+        <h3 class="text-lg font-bold text-ink leading-snug">Executive insight with GenAI</h3></div>
+        <p class="text-sm text-slate leading-relaxed">An executive dashboard package for the CFO and staff covering orders, revenue, shipments, GM, OM and EPS, with drill-down and AI-generated financial narratives. Plus <em>Ask Ana</em>, a natural-language finance assistant recognized with an Agilent India Innovates Award.</p>
+        <div class="flex flex-wrap gap-2 mt-auto"><span class="chip">CFO dashboards</span><span class="chip">GenAI narratives</span></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- LAB -->
-<section id="lab" class="py-20 px-5 bg-panel/40 border-y border-line">
+<section id="lab" class="py-16 px-5 bg-mist border-y border-line">
   <div class="max-w-7xl mx-auto">
     <div class="max-w-3xl mb-8 reveal">
-      <div class="mono text-xs text-cy mb-2">// INTERACTIVE LAB</div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Don't just read it — try how I think</h2>
-      <p class="text-gray-400 mt-3 text-sm">Four working demos that run live in your browser. They use <span class="text-gray-200 font-semibold">synthetic, illustrative data</span> (no company information) to show how I combine financial reasoning with ML and analytics.</p>
+      <div class="mono text-xs text-cyd mb-2">INTERACTIVE LAB</div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink">Don't just read it. Try how I think.</h2>
+      <p class="text-slate mt-3 text-sm">Four working demos that run live in your browser. They use <span class="text-ink font-semibold">synthetic, illustrative data</span> (no company information) to show how I combine financial reasoning with ML and analytics.</p>
     </div>
 
+    <div id="tabHint" class="flex items-center gap-2 mb-3 text-sm font-semibold text-cyd"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 shrink-0" aria-hidden="true"><path d="M14 4.1 12 6"/><path d="m5.1 8-2.9-.8"/><path d="m6 12-1.9 2"/><path d="M7.2 2.2 8 5.1"/><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg>Click any tab below to switch between the four live demos</div>
     <div class="flex flex-wrap gap-2 mb-6" id="tabs">
-      <button class="tab active" data-tab="t1"><i data-lucide="line-chart" class="inline w-4 h-4 mr-1"></i>1 · Forecast Lab</button>
-      <button class="tab" data-tab="t2"><i data-lucide="message-square" class="inline w-4 h-4 mr-1"></i>2 · Ask Ana (GenAI demo)</button>
-      <button class="tab" data-tab="t3"><i data-lucide="calculator" class="inline w-4 h-4 mr-1"></i>3 · Margin Bridge & Headcount Affordability</button>
-      <button class="tab" data-tab="t4"><i data-lucide="gauge" class="inline w-4 h-4 mr-1"></i>4 · Month Tracker (CFO Control Tower)</button>
+      <button class="tab active" data-tab="t1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg>1 · Forecast Lab</button>
+      <button class="tab" data-tab="t2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>2 · Ask Ana (GenAI demo)</button>
+      <button class="tab" data-tab="t3"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>3 · Margin Bridge & Headcount Affordability</button>
+      <button class="tab" data-tab="t4"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>4 · Month Tracker (CFO Control Tower)</button>
     </div>
 
     <!-- TAB 1 -->
@@ -157,36 +171,36 @@ details summary::-webkit-details-marker{display:none}
       <div class="grid lg:grid-cols-3 gap-6">
         <div class="panel p-6 lg:col-span-2">
           <div class="flex items-start justify-between gap-3 mb-4">
-            <div><h3 class="font-bold text-white">Backtest a revenue forecast</h3><p class="text-xs text-gray-400">Train on history, forecast the hold-out, score against actuals (MAPE → accuracy).</p></div>
+            <div><h3 class="font-bold text-ink">Backtest a revenue forecast</h3><p class="text-xs text-slate">Train on history, forecast the hold-out, score against actuals (MAPE → accuracy).</p></div>
             <span class="mono text-[11px] px-2 py-1 rounded bg-am/10 text-am border border-am/30">synthetic data</span>
           </div>
           <div class="relative h-80"><canvas id="fcChart"></canvas></div>
         </div>
         <div class="panel p-6 space-y-5">
           <div>
-            <div class="text-xs text-gray-400 mb-2">Model</div>
+            <div class="text-xs text-slate mb-2">Model</div>
             <div class="flex flex-wrap gap-2" id="modelChips"></div>
           </div>
           <div>
-            <div class="flex justify-between text-xs text-gray-400"><span>Forecast horizon</span><span class="mono text-cy" id="hVal">6 months</span></div>
+            <div class="flex justify-between text-xs text-slate"><span>Forecast horizon</span><span class="mono text-cyd" id="hVal">6 months</span></div>
             <input type="range" id="hor" min="3" max="12" value="6">
           </div>
           <div>
-            <div class="flex justify-between text-xs text-gray-400"><span>Data noise (volatility)</span><span class="mono text-cy" id="nVal">Medium</span></div>
+            <div class="flex justify-between text-xs text-slate"><span>Data noise (volatility)</span><span class="mono text-cyd" id="nVal">Medium</span></div>
             <input type="range" id="noise" min="1" max="3" value="2">
           </div>
-          <div class="rounded-xl bg-ink/70 border border-line p-4 text-center">
-            <div class="text-xs text-gray-400">Selected model accuracy</div>
+          <div class="rounded-xl bg-paper border border-line p-4 text-center">
+            <div class="text-xs text-slate">Selected model accuracy</div>
             <div class="text-4xl font-extrabold grad" id="accOut">--</div>
-            <div class="text-xs text-gray-500 mono" id="mapeOut"></div>
+            <div class="text-xs text-slate/80 mono" id="mapeOut"></div>
           </div>
           <div>
-            <div class="text-xs text-gray-400 mb-2">Leaderboard (live)</div>
+            <div class="text-xs text-slate mb-2">Leaderboard (live)</div>
             <div id="board" class="space-y-2"></div>
           </div>
         </div>
       </div>
-      <p class="text-xs text-gray-500 mt-3">Demo uses lightweight in-browser models. In production I use XGBoost, LightGBM, SARIMAX, Prophet and LSTM in Python, with driver-based features (backlog, pipeline, seasonality, FX) and finance review of every forecast.</p>
+      <p class="text-xs text-slate/80 mt-3">Demo uses lightweight in-browser models. In production I use XGBoost, LightGBM, SARIMAX, Prophet and LSTM in Python, with driver-based features (backlog, pipeline, seasonality, FX) and finance review of every forecast.</p>
     </div>
 
     <!-- TAB 2 -->
@@ -194,20 +208,20 @@ details summary::-webkit-details-marker{display:none}
       <div class="grid lg:grid-cols-3 gap-6">
         <div class="panel p-0 lg:col-span-2 flex flex-col h-[520px]">
           <div class="px-5 py-4 border-b border-line flex items-center justify-between">
-            <div class="flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-gradient-to-br from-cy to-em text-black font-bold flex items-center justify-center">A</div><div><div class="text-white font-semibold text-sm">Ask Ana</div><div class="text-[11px] text-em">● demo mode · sample P&L</div></div></div>
+            <div class="flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-cy text-white font-bold flex items-center justify-center">A</div><div><div class="text-ink font-semibold text-sm">Ask Ana</div><div class="text-[11px] text-em">● demo mode · sample P&L</div></div></div>
             <span class="mono text-[11px] px-2 py-1 rounded bg-am/10 text-am border border-am/30">synthetic data</span>
           </div>
           <div id="chat" class="flex-1 overflow-y-auto p-5 space-y-4 text-sm"></div>
           <form id="chatForm" class="p-4 border-t border-line flex gap-2">
-            <input id="chatIn" autocomplete="off" placeholder="Ask e.g. “Why did gross margin miss plan in Q3?”" class="flex-1 bg-ink border border-line rounded-xl px-4 py-3 text-sm text-white outline-none focus:border-cy">
-            <button class="bg-cy text-black font-bold rounded-xl px-5 text-sm hover:bg-cyan-300">Ask</button>
+            <input id="chatIn" autocomplete="off" placeholder="Ask e.g. “Why did gross margin miss plan in Q3?”" class="flex-1 bg-paper border border-line rounded-xl px-4 py-3 text-sm text-ink outline-none focus:border-cy">
+            <button class="bg-cy text-white font-bold rounded-xl px-5 text-sm hover:bg-cyd">Ask</button>
           </form>
         </div>
         <div class="panel p-6 space-y-4">
-          <h3 class="font-bold text-white">Try these</h3>
+          <h3 class="font-bold text-ink">Try these</h3>
           <div class="flex flex-col gap-2" id="suggest"></div>
-          <div class="text-xs text-gray-400 leading-relaxed border-t border-line pt-4">
-            The real <em>Ask Ana</em> connects natural-language questions to governed P&L, margin, variance and forecast data. This demo shows the experience with a small synthetic dataset and rule-based intent matching — no company data is shown here.
+          <div class="text-xs text-slate leading-relaxed border-t border-line pt-4">
+            The real <em>Ask Ana</em> connects natural-language questions to governed P&L, margin, variance and forecast data. This demo shows the experience with a small synthetic dataset and rule-based intent matching. No company data is shown here.
           </div>
         </div>
       </div>
@@ -217,26 +231,26 @@ details summary::-webkit-details-marker{display:none}
     <div id="t3" class="tabpane hidden">
       <div class="grid lg:grid-cols-3 gap-6">
         <div class="panel p-6 space-y-5">
-          <div class="flex items-center justify-between"><h3 class="font-bold text-white">Scenario drivers</h3><span class="mono text-[11px] px-2 py-1 rounded bg-am/10 text-am border border-am/30">illustrative</span></div>
-          <div><div class="flex justify-between text-xs text-gray-400"><span>Annual revenue plan</span><span class="mono text-cy" id="rVal"></span></div><input type="range" id="rev" min="500" max="2000" step="50" value="1000"></div>
-          <div><div class="flex justify-between text-xs text-gray-400"><span>Gross margin %</span><span class="mono text-cy" id="gmVal"></span></div><input type="range" id="gm" min="40" max="70" step="0.5" value="55"></div>
-          <div><div class="flex justify-between text-xs text-gray-400"><span>Current opex % of revenue</span><span class="mono text-cy" id="oxVal"></span></div><input type="range" id="ox" min="20" max="50" step="0.5" value="32"></div>
-          <div><div class="flex justify-between text-xs text-gray-400"><span>Target operating margin %</span><span class="mono text-cy" id="tmVal"></span></div><input type="range" id="tm" min="10" max="35" step="0.5" value="22"></div>
-          <div><div class="flex justify-between text-xs text-gray-400"><span>Loaded cost per head ($K)</span><span class="mono text-cy" id="lcVal"></span></div><input type="range" id="lc" min="40" max="200" step="5" value="95"></div>
+          <div class="flex items-center justify-between"><h3 class="font-bold text-ink">Scenario drivers</h3><span class="mono text-[11px] px-2 py-1 rounded bg-am/10 text-am border border-am/30">illustrative</span></div>
+          <div><div class="flex justify-between text-xs text-slate"><span>Annual revenue plan</span><span class="mono text-cyd" id="rVal"></span></div><input type="range" id="rev" min="500" max="2000" step="50" value="1000"></div>
+          <div><div class="flex justify-between text-xs text-slate"><span>Gross margin %</span><span class="mono text-cyd" id="gmVal"></span></div><input type="range" id="gm" min="40" max="70" step="0.5" value="55"></div>
+          <div><div class="flex justify-between text-xs text-slate"><span>Current opex % of revenue</span><span class="mono text-cyd" id="oxVal"></span></div><input type="range" id="ox" min="20" max="50" step="0.5" value="32"></div>
+          <div><div class="flex justify-between text-xs text-slate"><span>Target operating margin %</span><span class="mono text-cyd" id="tmVal"></span></div><input type="range" id="tm" min="10" max="35" step="0.5" value="22"></div>
+          <div><div class="flex justify-between text-xs text-slate"><span>Loaded cost per head ($K)</span><span class="mono text-cyd" id="lcVal"></span></div><input type="range" id="lc" min="40" max="200" step="5" value="95"></div>
           <hr class="border-line">
-          <div class="text-xs text-gray-400 font-semibold">Variance levers vs plan (% of revenue)</div>
-          <div><div class="flex justify-between text-xs text-gray-400"><span>Price</span><span class="mono text-cy" id="pVal"></span></div><input type="range" id="pr" min="-3" max="3" step="0.25" value="1"></div>
-          <div><div class="flex justify-between text-xs text-gray-400"><span>Volume</span><span class="mono text-cy" id="vVal"></span></div><input type="range" id="vo" min="-5" max="5" step="0.25" value="-1.5"></div>
-          <div><div class="flex justify-between text-xs text-gray-400"><span>FX</span><span class="mono text-cy" id="fVal"></span></div><input type="range" id="fx" min="-3" max="3" step="0.25" value="-0.75"></div>
+          <div class="text-xs text-slate font-semibold">Variance levers vs plan (% of revenue)</div>
+          <div><div class="flex justify-between text-xs text-slate"><span>Price</span><span class="mono text-cyd" id="pVal"></span></div><input type="range" id="pr" min="-3" max="3" step="0.25" value="1"></div>
+          <div><div class="flex justify-between text-xs text-slate"><span>Volume</span><span class="mono text-cyd" id="vVal"></span></div><input type="range" id="vo" min="-5" max="5" step="0.25" value="-1.5"></div>
+          <div><div class="flex justify-between text-xs text-slate"><span>FX</span><span class="mono text-cyd" id="fVal"></span></div><input type="range" id="fx" min="-3" max="3" step="0.25" value="-0.75"></div>
         </div>
         <div class="lg:col-span-2 space-y-6">
           <div class="grid sm:grid-cols-3 gap-4" id="kpiRow"></div>
           <div class="panel p-6">
-            <h3 class="font-bold text-white mb-1">Operating income bridge: Plan → Outlook</h3>
-            <p class="text-xs text-gray-400 mb-3">Price, volume, FX and opex levers walk plan operating income to outlook — the way I frame variance for the CFO.</p>
+            <h3 class="font-bold text-ink mb-1">Operating income bridge: Plan → Outlook</h3>
+            <p class="text-xs text-slate mb-3">Price, volume, FX and opex levers walk plan operating income to outlook, the way I frame variance for the CFO.</p>
             <div class="relative h-72"><canvas id="bridgeChart"></canvas></div>
           </div>
-          <div class="panel p-5 text-sm text-gray-300 leading-relaxed" id="insight"></div>
+          <div class="panel p-5 text-sm text-slate leading-relaxed" id="insight"></div>
         </div>
       </div>
     </div>
@@ -244,8 +258,8 @@ details summary::-webkit-details-marker{display:none}
     <div id="t4" class="tabpane hidden">
       <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
         <div>
-          <h3 class="font-bold text-white text-lg">Daily Month-Progress Tracker: Orders · Revenue · Shipments · Backlog vs Daily Forecast</h3>
-          <p class="text-xs text-gray-400">Move the day slider to replay the month. Click a metric card to switch the chart. Insights regenerate for every day.</p>
+          <h3 class="font-bold text-ink text-lg">Daily Month-Progress Tracker: Orders · Revenue · Shipments · Backlog vs Daily Forecast</h3>
+          <p class="text-xs text-slate">Move the day slider to replay the month. Click a metric card to switch the chart. Insights regenerate for every day.</p>
         </div>
         <span class="mono text-[11px] px-2 py-1 rounded bg-am/10 text-am border border-am/30">synthetic data · $M</span>
       </div>
@@ -253,7 +267,7 @@ details summary::-webkit-details-marker{display:none}
       <div class="grid lg:grid-cols-3 gap-6">
         <div class="panel p-6 lg:col-span-2">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <div class="text-white font-semibold text-sm" id="ctTitle"></div>
+            <div class="text-ink font-semibold text-sm" id="ctTitle"></div>
             <div class="flex gap-2" id="ctViewChips">
               <button class="chip active" data-v="cum">Cumulative (MTD)</button>
               <button class="chip" data-v="day">Daily</button>
@@ -261,34 +275,34 @@ details summary::-webkit-details-marker{display:none}
           </div>
           <div class="relative h-80"><canvas id="ctChart"></canvas></div>
           <div class="mt-5">
-            <div class="text-xs text-gray-400 mb-2" id="ctHeatTitle"></div>
+            <div class="text-xs text-slate mb-2" id="ctHeatTitle"></div>
             <div id="ctHeat" class="flex gap-1"></div>
-            <div class="flex flex-wrap gap-3 text-[11px] text-gray-500 mt-2">
-              <span><span class="inline-block w-2.5 h-2.5 rounded-sm align-middle" style="background:#34d399"></span> ahead of forecast</span>
-              <span><span class="inline-block w-2.5 h-2.5 rounded-sm align-middle" style="background:#fbbf24"></span> within ±2%</span>
-              <span><span class="inline-block w-2.5 h-2.5 rounded-sm align-middle" style="background:#f87171"></span> behind forecast</span>
+            <div class="flex flex-wrap gap-3 text-[11px] text-slate/80 mt-2">
+              <span><span class="inline-block w-2.5 h-2.5 rounded-sm align-middle" style="background:#4E9A86"></span> ahead of forecast</span>
+              <span><span class="inline-block w-2.5 h-2.5 rounded-sm align-middle" style="background:#D9893B"></span> within ±2%</span>
+              <span><span class="inline-block w-2.5 h-2.5 rounded-sm align-middle" style="background:#D0607A"></span> behind forecast</span>
             </div>
           </div>
         </div>
         <div class="panel p-6 space-y-5">
-          <h3 class="font-bold text-white">Controls</h3>
+          <h3 class="font-bold text-ink">Controls</h3>
           <div>
-            <div class="flex justify-between text-xs text-gray-400"><span>Month progress</span><span class="mono text-cy" id="ctDayVal"></span></div>
+            <div class="flex justify-between text-xs text-slate"><span>Month progress</span><span class="mono text-cyd" id="ctDayVal"></span></div>
             <input type="range" id="ctDay" min="1" max="22" value="14">
-            <div class="h-1.5 bg-ink rounded mt-2"><div class="h-1.5 rounded bg-gradient-to-r from-cy to-em" id="ctBar"></div></div>
+            <div class="h-1.5 bg-paper rounded mt-2"><div class="h-1.5 rounded bg-cy" id="ctBar"></div></div>
           </div>
           <div>
-            <div class="flex justify-between text-xs text-gray-400"><span>Recovery lever: expedite remaining shipments & revenue</span><span class="mono text-cy" id="ctExpVal"></span></div>
+            <div class="flex justify-between text-xs text-slate"><span>Recovery lever: expedite remaining shipments & revenue</span><span class="mono text-cyd" id="ctExpVal"></span></div>
             <input type="range" id="ctExp" min="0" max="15" step="1" value="0">
           </div>
-          <div class="text-xs text-gray-400 leading-relaxed border-t border-line pt-4">
-            <span class="text-gray-200 font-semibold">How the landing is projected:</span> month-to-date pacing vs forecast is applied to the remaining forecast days, then adjusted by the recovery lever. Backlog = opening backlog + orders − shipments.
+          <div class="text-xs text-slate leading-relaxed border-t border-line pt-4">
+            <span class="text-ink font-semibold">How the landing is projected:</span> month-to-date pacing vs forecast is applied to the remaining forecast days, then adjusted by the recovery lever. Backlog = opening backlog + orders − shipments.
           </div>
           <button id="ctCopy" class="chip w-full text-center">Copy CFO summary</button>
         </div>
       </div>
       <div class="mt-6">
-        <div class="flex items-center gap-2 mb-3"><i data-lucide="lightbulb" class="w-4 h-4 text-am"></i><h3 class="font-bold text-white">Actionable insights for today</h3><span class="text-[11px] text-gray-500 mono" id="ctInsTag"></span></div>
+        <div class="flex items-center gap-2 mb-3"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-am" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg><h3 class="font-bold text-ink">Actionable insights for today</h3><span class="text-[11px] text-slate/80 mono" id="ctInsTag"></span></div>
         <div id="ctInsights" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
       </div>
     </div>
@@ -297,12 +311,12 @@ details summary::-webkit-details-marker{display:none}
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="py-20 px-5">
+<section id="skills" class="py-16 px-5">
   <div class="max-w-7xl mx-auto">
     <div class="max-w-3xl mb-10 reveal">
-      <div class="mono text-xs text-cy mb-2">// SKILLS MAP</div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Where finance and technology meet</h2>
-      <p class="text-gray-400 mt-3 text-sm">Filter by capability. The radar shows self-assessed depth across the areas I work in.</p>
+      <div class="mono text-xs text-cyd mb-2">SKILLS MAP</div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink">Where finance and technology meet</h2>
+      <p class="text-slate mt-3 text-sm">Filter by capability. The radar shows self-assessed depth across the areas I work in.</p>
     </div>
     <div class="grid lg:grid-cols-5 gap-6">
       <div class="panel p-6 lg:col-span-2 reveal"><div class="relative h-80"><canvas id="radar"></canvas></div></div>
@@ -310,9 +324,9 @@ details summary::-webkit-details-marker{display:none}
         <div class="flex flex-wrap gap-2 mb-5" id="skillFilter">
           <button class="chip active" data-f="all">All</button>
           <button class="chip" data-f="ai">AI & ML</button>
-          <button class="chip" data-f="fpa">FP&A & Planning</button>
+          <button class="chip" data-f="fpa">Finance & Planning Systems</button>
           <button class="chip" data-f="data">Data & BI</button>
-          <button class="chip" data-f="lead">Leadership</button>
+          <button class="chip" data-f="lead">Transformation & Team</button>
         </div>
         <div id="skillGrid" class="grid sm:grid-cols-2 gap-4"></div>
       </div>
@@ -321,108 +335,112 @@ details summary::-webkit-details-marker{display:none}
 </section>
 
 <!-- JOURNEY -->
-<section id="journey" class="py-20 px-5 bg-panel/40 border-y border-line">
-  <div class="max-w-5xl mx-auto">
+<section id="journey" class="py-16 px-5 bg-mist border-y border-line">
+  <div class="max-w-7xl mx-auto">
     <div class="max-w-3xl mb-12 reveal">
-      <div class="mono text-xs text-cy mb-2">// EXPERIENCE</div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Progressive leadership at Agilent Technologies</h2>
-      <p class="text-gray-400 mt-3 text-sm">Click a role to expand responsibilities and outcomes.</p>
+      <div class="mono text-xs text-cyd mb-2">EXPERIENCE</div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink">19 years building finance, data and AI capability</h2>
+      <p class="text-slate mt-3 text-sm">Agilent Technologies and American Express. Click a role to expand.</p>
     </div>
     <div class="space-y-4">
       <details class="panel p-6 reveal group" open>
         <summary class="flex flex-wrap items-center justify-between gap-2">
-          <div><div class="text-white font-bold">Finance Leader – FP&A, Planning Systems & Digital Finance</div><div class="text-sm text-cy">Agilent Technologies</div></div>
-          <span class="mono text-xs text-gray-400">May 2025 – Present</span>
+          <div><div class="text-ink font-bold">Finance Transformation & Analytics Lead – Finance Systems, BI & Planning, Digital Finance & Data Insights</div><div class="text-sm text-cyd">Agilent Technologies</div></div>
+          <span class="mono text-xs text-slate">May 2025 – Present</span>
         </summary>
-        <ul class="mt-4 space-y-2 text-sm text-gray-300 list-disc pl-5">
-          <li>Lead global FP&A teams delivering financial intelligence and guidance support to the CFO.</li>
-          <li>Own Hyperion Essbase planning architecture and the CFO Management Reporting Package (WD7/WD8).</li>
-          <li>Built and run the Revenue Control Tower for order intake, backlog, blocked orders and at-risk deals with AI risk scoring.</li>
-          <li>Spearhead the Ignite Finance Transformation program.</li>
+        <ul class="mt-4 space-y-2 text-sm text-slate list-disc pl-5">
+          <li>Deliver the monthly CFO Management Reporting Package: orders, revenue, gross margin, actual vs. plan vs. forecast vs. prior year, currency, price-volume-mix and guidance attainment.</li>
+          <li>Architected the Revenue Control Tower for order intake, shipments, backlog, blocked orders and at-risk deals, with embedded AI/ML forecasting on Power BI, Microsoft Fabric and Snowflake.</li>
+          <li>Built the executive dashboard package for the CFO and staff (orders, revenue, shipments, GM, OM, EPS) with drill-down and AI-generated financial narratives.</li>
+          <li>Partner with IT on Snowflake and Fabric data models and data products for GL, orders, revenue and forecast &amp; plan data.</li>
+          <li>Develop ML forecasting models (SARIMAX, LightGBM, XGBoost, Neural Prophet) for orders and revenue, with reported accuracy above 95%.</li>
+          <li>Automate Oracle Hyperion Essbase planning applications and manage dimensions, hierarchies and metadata; ran PoCs on Oracle EPM Cloud and SAP Analytics Cloud.</li>
+          <li>Guide a team of management reporting, BI and analytics specialists while staying hands-on.</li>
         </ul>
       </details>
       <details class="panel p-6 reveal">
         <summary class="flex flex-wrap items-center justify-between gap-2">
-          <div><div class="text-white font-bold">Manager II – FP&A, Business Intelligence & Finance Systems</div><div class="text-sm text-em">Agilent Technologies</div></div>
-          <span class="mono text-xs text-gray-400">Nov 2020 – May 2025</span>
+          <div><div class="text-ink font-bold">Manager II – Business Intelligence & Finance Systems</div><div class="text-sm text-em">Agilent Technologies</div></div>
+          <span class="mono text-xs text-slate">Nov 2020 – May 2025</span>
         </summary>
-        <ul class="mt-4 space-y-2 text-sm text-gray-300 list-disc pl-5">
-          <li>Managed consolidated management P&L reporting, rolling forecasts, annual planning (SPR) and Long-Range Planning (LRP).</li>
-          <li>Built enterprise headcount affordability models linked to P&L guardrails and margin targets.</li>
-          <li>Deployed AI/ML forecasting models achieving 95%+ accuracy; created the Ask Ana GenAI assistant.</li>
-          <li>Recognized with Agilent Innovates awards (2022 India, 2023 Worldwide Group).</li>
+        <ul class="mt-4 space-y-2 text-sm text-slate list-disc pl-5">
+          <li>Designed a new in-memory profitability data model for margin by product, customer and region.</li>
+          <li>Built an Integrated Analytics Dashboard across general ledger, profitability, payables, receivables and travel &amp; expense data, drilling from summary P&amp;L to transactions.</li>
+          <li>Delivered orders analytics: Average Selling Price, Orders by End Market and Revenue by End Market.</li>
+          <li>Created automated reconciliations between source systems and reporting layers.</li>
+          <li>Built Ask Ana, a generative AI financial chatbot (2022 Agilent India Innovates Award).</li>
+          <li>Built price-volume-currency-mix analytics and a cost-allocation model; managed historical restatements and hierarchy reclassifications.</li>
         </ul>
       </details>
       <details class="panel p-6 reveal">
         <summary class="flex flex-wrap items-center justify-between gap-2">
-          <div><div class="text-white font-bold">Manager I – Analytics & Business Intelligence</div><div class="text-sm text-cy">Agilent Technologies</div></div>
-          <span class="mono text-xs text-gray-400">Jan 2015 – Oct 2020</span>
+          <div><div class="text-ink font-bold">Manager I – Analytics & Business Intelligence</div><div class="text-sm text-cyd">Agilent Technologies</div></div>
+          <span class="mono text-xs text-slate">Jan 2015 – Oct 2020</span>
         </summary>
-        <ul class="mt-4 space-y-2 text-sm text-gray-300 list-disc pl-5">
-          <li>Moved finance teams from manual spreadsheets to real-time self-service dashboards (TIBCO Spotfire, Qlik, Power BI).</li>
-          <li>Developed product profitability analytics and automated SAP CO-PA data pipelines.</li>
-          <li>Delivered enterprise financial modeling supporting operating margin improvement (2019 Global Innovates Award).</li>
+        <ul class="mt-4 space-y-2 text-sm text-slate list-disc pl-5">
+          <li>Moved finance teams from spreadsheets to self-service dashboards in TIBCO Spotfire, Qlik and Power BI.</li>
+          <li>Built profitability, gross-margin and product-performance dashboards and automated data pipelines from ERP and Oracle Essbase.</li>
+          <li>Built the analytical model behind an enterprise operating-margin improvement program (2019 Agilent Global Innovates Award).</li>
         </ul>
       </details>
       <details class="panel p-6 reveal">
         <summary class="flex flex-wrap items-center justify-between gap-2">
-          <div><div class="text-white font-bold">Lead & Senior Financial Analyst Roles</div><div class="text-sm text-gray-400">Agilent · American Express · Paras</div></div>
-          <span class="mono text-xs text-gray-400">2005 – 2015</span>
+          <div><div class="text-ink font-bold">Financial Reporting, Planning & Analyst Roles</div><div class="text-sm text-slate">Agilent · American Express · Paras Buildtech</div></div>
+          <span class="mono text-xs text-slate">2005 – 2015</span>
         </summary>
-        <ul class="mt-4 space-y-2 text-sm text-gray-300 list-disc pl-5">
-          <li>Administered Hyperion Essbase planning applications and automated banking reconciliations with VBA macros.</li>
-          <li>Awards: 2015 CFO Club Award; 2013 Pan-India Employee of the Year; 2007 & 2006 STAR and functional excellence recognition.</li>
+        <ul class="mt-4 space-y-2 text-sm text-slate list-disc pl-5">
+          <li>Automated reporting workflows, reconciliations and quality checks to speed up month-end and quarter-end reporting.</li>
+          <li>Administered Oracle Hyperion Essbase applications: cube design, dimension hierarchies, load rules, calc scripts and MDX reporting.</li>
+          <li>Automated foreign-currency cash reconciliations with VBA at American Express.</li>
         </ul>
       </details>
     </div>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-12">
-      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-cy font-bold">2023</span><i data-lucide="award" class="w-4 h-4 text-cy"></i></div><div class="text-white font-semibold text-sm">Agilent Innovates – Worldwide Group Award</div></div>
-      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-em font-bold">2022</span><i data-lucide="sparkles" class="w-4 h-4 text-em"></i></div><div class="text-white font-semibold text-sm">Agilent India Innovates Award – Ask Ana</div></div>
-      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-cy font-bold">2019</span><i data-lucide="trending-up" class="w-4 h-4 text-cy"></i></div><div class="text-white font-semibold text-sm">Agilent Global Innovates Award</div></div>
-      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-gray-400 font-bold">2015</span><i data-lucide="shield-check" class="w-4 h-4 text-gray-400"></i></div><div class="text-white font-semibold text-sm">CFO Club Award</div></div>
-      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-gray-400 font-bold">2013</span><i data-lucide="user-check" class="w-4 h-4 text-gray-400"></i></div><div class="text-white font-semibold text-sm">Pan-India Employee of the Year</div></div>
-      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-gray-400 font-bold">2007 · 2006</span><i data-lucide="star" class="w-4 h-4 text-gray-400"></i></div><div class="text-white font-semibold text-sm">STAR & Functional Excellence Awards</div></div>
+      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-cyd font-bold">2023</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-cyd" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div><div class="text-ink font-semibold text-sm">Agilent Innovates – Worldwide Group Award</div></div>
+      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-em font-bold">2022</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-em" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg></div><div class="text-ink font-semibold text-sm">Agilent India Innovates Award – Ask Ana</div></div>
+      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-cyd font-bold">2019</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-cyd" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><div class="text-ink font-semibold text-sm">Agilent Global Innovates Award</div></div>
+      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-slate font-bold">2015</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-slate" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="text-ink font-semibold text-sm">CFO Club Award</div></div>
+      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-slate font-bold">2013</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-slate" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg></div><div class="text-ink font-semibold text-sm">Pan-India Employee of the Year</div></div>
+      <div class="panel p-5 reveal"><div class="flex justify-between text-xs mb-2"><span class="text-slate font-bold">2007 · 2006</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-slate" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div><div class="text-ink font-semibold text-sm">STAR & Functional Excellence Awards</div></div>
     </div>
   </div>
 </section>
 
 <!-- 90 DAYS -->
-<section id="plan" class="py-20 px-5">
-  <div class="max-w-6xl mx-auto">
+<section id="plan" class="py-16 px-5">
+  <div class="max-w-7xl mx-auto">
     <div class="max-w-3xl mb-10 reveal">
-      <div class="mono text-xs text-cy mb-2">// FIRST 90 DAYS</div>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white">How I'd add value from day one</h2>
+      <div class="mono text-xs text-cyd mb-2">FIRST 90 DAYS</div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink">How I'd add value from day one</h2>
     </div>
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="panel p-6 reveal"><div class="mono text-cy text-xs mb-2">DAYS 1–30</div><h3 class="text-white font-bold mb-3">Listen & baseline</h3><ul class="text-sm text-gray-400 space-y-2 list-disc pl-5"><li>Map planning, close and reporting workflows and pain points</li><li>Audit forecast accuracy and bias by business and horizon</li><li>Meet stakeholders; learn the decisions finance must support</li></ul></div>
-      <div class="panel p-6 reveal"><div class="mono text-em text-xs mb-2">DAYS 31–60</div><h3 class="text-white font-bold mb-3">Quick wins</h3><ul class="text-sm text-gray-400 space-y-2 list-disc pl-5"><li>Automate the highest-effort recurring reports</li><li>Pilot a driver-based ML forecast against the current process</li><li>Launch an executive KPI view with agreed definitions</li></ul></div>
-      <div class="panel p-6 reveal"><div class="mono text-am text-xs mb-2">DAYS 61–90</div><h3 class="text-white font-bold mb-3">Scale & embed</h3><ul class="text-sm text-gray-400 space-y-2 list-disc pl-5"><li>Roadmap for planning systems and data foundation</li><li>Governance, controls and model monitoring in place</li><li>Coach analysts on AI-assisted analysis and storytelling</li></ul></div>
+    <div class="grid lg:grid-cols-3 gap-6">
+      <div class="panel p-6 reveal"><div class="mono text-cyd text-xs mb-2">DAYS 1–30</div><h3 class="text-ink font-bold mb-3">Learn & baseline</h3><ul class="text-sm text-slate space-y-2 list-disc pl-5"><li>Map reporting, close and planning workflows and the systems behind them</li><li>Inventory finance data sources, hierarchies and manual hand-offs</li><li>Meet stakeholders; learn which decisions the reports must support</li></ul></div>
+      <div class="panel p-6 reveal"><div class="mono text-em text-xs mb-2">DAYS 31–60</div><h3 class="text-ink font-bold mb-3">Quick wins</h3><ul class="text-sm text-slate space-y-2 list-disc pl-5"><li>Automate the highest-effort recurring reports and reconciliations</li><li>Pilot an ML orders or revenue forecast alongside the current process</li><li>Launch an executive KPI dashboard with agreed definitions</li></ul></div>
+      <div class="panel p-6 reveal"><div class="mono text-am text-xs mb-2">DAYS 61–90</div><h3 class="text-ink font-bold mb-3">Scale & embed</h3><ul class="text-sm text-slate space-y-2 list-disc pl-5"><li>Roadmap for finance data products and planning-system automation</li><li>Data quality, controls and model monitoring in place</li><li>Help analysts adopt self-service BI and AI-assisted analysis</li></ul></div>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<footer id="contact" class="py-20 px-5 bg-gradient-to-b from-panel/40 to-ink border-t border-line">
+<footer id="contact" class="py-16 px-5 bg-gradient-to-b from-mist to-paper border-t border-line">
   <div class="max-w-4xl mx-auto text-center space-y-6 reveal">
-    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Let's build a smarter finance function together</h2>
-    <p class="text-gray-400 max-w-2xl mx-auto text-sm">If you're hiring for FP&A leadership, finance transformation or AI-enabled analytics, I'd welcome a conversation about where I can contribute.</p>
+    <h2 class="text-3xl sm:text-4xl font-extrabold text-ink">Let's build a smarter finance function together</h2>
+    <p class="text-slate max-w-2xl mx-auto text-sm">If you're hiring for finance transformation, finance systems, BI and reporting, or AI/ML forecasting, I'd welcome a conversation about where I can contribute.</p>
     <div class="flex flex-wrap justify-center gap-3">
-      <a href="mailto:bajajpuneetbajaj@gmail.com?subject=Opportunity%20for%20Puneet%20Bajaj" class="bg-cy text-black font-bold px-6 py-3 rounded-xl text-sm hover:bg-cyan-300 flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i>bajajpuneetbajaj@gmail.com</a>
-      <a href="tel:+919711166242" class="panel px-6 py-3 text-sm font-semibold text-white hover:border-cy flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-cy"></i>+91-9711166242</a>
-      <!-- TODO: replace with your real LinkedIn profile URL -->
-      <a href="https://www.linkedin.com/in/puneetbajaj81" target="_blank" rel="noopener" class="panel px-6 py-3 text-sm font-semibold text-white hover:border-cy flex items-center gap-2"><i data-lucide="linkedin" class="w-4 h-4 text-cy"></i>LinkedIn</a>
+      <a href="mailto:bajajpuneetbajaj@gmail.com?subject=Opportunity%20for%20Puneet%20Bajaj" class="inline-flex items-center justify-center gap-2 h-12 px-6 w-full sm:w-auto rounded-xl bg-cy text-white font-bold text-sm leading-none whitespace-nowrap hover:bg-cyd transition"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>bajajpuneetbajaj@gmail.com</a>
+      <a href="tel:+919711166242" class="panel inline-flex items-center justify-center gap-2 h-12 px-6 w-full sm:w-auto !rounded-xl text-sm font-semibold text-ink leading-none whitespace-nowrap hover:border-cy transition"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-cyd" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91-9711166242</a>
+      <a href="https://www.linkedin.com/in/puneetbajaj81" target="_blank" rel="noopener" class="panel inline-flex items-center justify-center gap-2 h-12 px-6 w-full sm:w-auto !rounded-xl text-sm font-semibold text-ink leading-none whitespace-nowrap hover:border-cy transition"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 w-4 h-4 text-cyd" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
     </div>
-    <div class="grid sm:grid-cols-2 gap-3 max-w-2xl mx-auto pt-6 text-left text-xs text-gray-400">
-      <div class="panel p-4"><span class="text-gray-200 font-semibold">Education:</span> MBA (Finance) – AIMA · M.Com & B.Com – Delhi University · PGDIBO · Taxation & Corporate Law</div>
-      <div class="panel p-4"><span class="text-gray-200 font-semibold">Location:</span> India · open to hybrid / remote / relocation discussions</div>
+    <div class="grid sm:grid-cols-2 items-start gap-3 max-w-2xl mx-auto pt-6 text-left text-xs text-slate">
+      <div class="panel p-4"><span class="text-ink font-semibold">Education:</span> MBA (Finance) – AIMA · M.Com · B.Com – Delhi University · PG Diploma in International Business Operations · Taxation & Corporate Law · Advanced Diploma in Software Technology – CMC</div>
+      <div class="panel p-4"><span class="text-ink font-semibold">Location:</span> Delhi NCR, India · open to hybrid / remote / relocation discussions</div>
     </div>
-    <div class="text-xs text-gray-600 pt-6">© 2026 Puneet Bajaj. Interactive demos use synthetic data for illustration only.</div>
+    <div class="text-xs text-slate/70 pt-6">© 2026 Puneet Bajaj. Interactive demos use synthetic data for illustration only.</div>
   </div>
 </footer>
 
 <script>
-lucide.createIcons();
 
 /* ---------- reveal + counters ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
@@ -440,8 +458,8 @@ document.querySelectorAll('#tabs .tab').forEach(b=>b.onclick=()=>{
   window.dispatchEvent(new Event('resize'));
 });
 
-Chart.defaults.color='#9ca3af';Chart.defaults.font.family='Inter';
-const grid={color:'rgba(55,65,81,.35)'};
+Chart.defaults.color='#5A6782';Chart.defaults.font.family="'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif";
+const grid={color:'rgba(31,42,68,.08)'};
 
 /* ---------- TAB 1: Forecast lab ---------- */
 function rng(seed){return()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646}}
@@ -486,15 +504,15 @@ function updateFc(){
   document.getElementById('accOut').textContent=(100-sel.mape).toFixed(1)+'%';
   document.getElementById('mapeOut').textContent='MAPE '+sel.mape.toFixed(2)+'% on '+h+'-month hold-out';
   const sorted=[...res].sort((a,b)=>a.mape-b.mape);
-  document.getElementById('board').innerHTML=sorted.map((r,i)=>`<div class="flex items-center gap-2 text-xs"><span class="w-4 text-gray-500 mono">${i+1}</span><span class="w-32 truncate ${r.k===selModel?'text-cy font-semibold':'text-gray-300'}">${r.name}</span><div class="flex-1 h-2 bg-ink rounded"><div class="h-2 rounded ${i===0?'bg-em':'bg-cy/60'}" style="width:${Math.max(4,100-r.mape*3)}%"></div></div><span class="mono text-gray-400 w-12 text-right">${(100-r.mape).toFixed(1)}%</span></div>`).join('');
+  document.getElementById('board').innerHTML=sorted.map((r,i)=>`<div class="flex items-center gap-2 text-xs"><span class="w-4 text-slate/80 mono">${i+1}</span><span class="w-32 truncate ${r.k===selModel?'text-cyd font-semibold':'text-slate'}">${r.name}</span><div class="flex-1 h-2 bg-paper rounded"><div class="h-2 rounded ${i===0?'bg-em':'bg-cy/60'}" style="width:${Math.max(4,100-r.mape*3)}%"></div></div><span class="mono text-slate w-12 text-right">${(100-r.mape).toFixed(1)}%</span></div>`).join('');
   const split=d.length-h;
   const fArr=Array(d.length).fill(null);sel.f.forEach((v,i)=>fArr[split+i]=v);
   const aHist=d.map((v,i)=>i<split?v:null);
   const aTest=d.map((v,i)=>i>=split-1?v:null);
   const cfg={labels,datasets:[
-    {label:'History (train)',data:aHist,borderColor:'#64748b',pointRadius:0,borderWidth:2,tension:.3},
-    {label:'Actual (hold-out)',data:aTest,borderColor:'#34d399',pointRadius:3,borderWidth:2,tension:.3},
-    {label:'Forecast – '+models[selModel].name,data:fArr,borderColor:'#22d3ee',borderDash:[6,4],pointRadius:3,borderWidth:2.5,tension:.3}]};
+    {label:'History (train)',data:aHist,borderColor:'#9AA4BA',pointRadius:0,borderWidth:2,tension:.3},
+    {label:'Actual (hold-out)',data:aTest,borderColor:'#4E9A86',pointRadius:3,borderWidth:2,tension:.3},
+    {label:'Forecast – '+models[selModel].name,data:fArr,borderColor:'#5B6CD6',borderDash:[6,4],pointRadius:3,borderWidth:2.5,tension:.3}]};
   if(!fcChart){fcChart=new Chart(document.getElementById('fcChart'),{type:'line',data:cfg,options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{labels:{boxWidth:12}}},scales:{x:{grid,ticks:{maxTicksLimit:10}},y:{grid,title:{display:true,text:'Revenue index'}}}}})}
   else{fcChart.data=cfg;fcChart.update()}
 }
@@ -516,7 +534,7 @@ const GPP=Q.map((_,i)=>Object.values(D).reduce((s,x)=>s+x.plan[i]*x.gmp[i]/100,0
 const OI=GP.map((g,i)=>g-OPEX.act[i]),OIP=GPP.map((g,i)=>g-OPEX.plan[i]);
 const f1=v=>v.toFixed(1),pct=v=>v.toFixed(1)+'%',sgn=v=>(v>=0?'+':'')+v.toFixed(1);
 function qOf(s){const m=s.match(/q([1-4])/i);return m?+m[1]-1:null}
-function table(rows,head){return `<div class="overflow-x-auto mt-2"><table class="w-full text-xs"><thead><tr class="text-gray-400 text-left">${head.map(h=>`<th class="py-1 pr-3 font-medium">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr class="border-t border-line">${r.map((c,i)=>`<td class="py-1 pr-3 ${i?'mono':''} text-gray-200">${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
+function table(rows,head){return `<div class="overflow-x-auto mt-2"><table class="w-full text-xs"><thead><tr class="text-slate text-left">${head.map(h=>`<th class="py-1 pr-3 font-medium">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr class="border-t border-line">${r.map((c,i)=>`<td class="py-1 pr-3 ${i?'mono':''} text-ink">${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
 function answer(q){
   const s=q.toLowerCase(),qi=qOf(s)??3,qn=Q[qi];
   const seg=Object.keys(D).find(k=>s.includes(k.split(' ')[0].toLowerCase()));
@@ -525,7 +543,7 @@ function answer(q){
     return `Using a simple trend on the first three quarters, the model points to roughly <b>$${f1(fc)}M</b> for Q4 revenue vs. an actual/plan of $${f1(REV[3])}M / $${f1(PLAN[3])}M in this sample. In production, Ask Ana pulls the ML forecast and flags guidance risk by driver.`;
   }
   if(/headcount|opex|expense|cost/.test(s)){
-    return `<b>Opex ${qn}:</b> $${OPEX.act[qi]}M vs plan $${OPEX.plan[qi]}M (${sgn(OPEX.act[qi]-OPEX.plan[qi])}M, ${pct(OPEX.act[qi]/REV[qi]*100)} of revenue). `+(OPEX.act[qi]>OPEX.plan[qi]?'Spend is running above plan — worth checking hiring timing and variable comp.':'Spend is at or below plan.');
+    return `<b>Opex ${qn}:</b> $${OPEX.act[qi]}M vs plan $${OPEX.plan[qi]}M (${sgn(OPEX.act[qi]-OPEX.plan[qi])}M, ${pct(OPEX.act[qi]/REV[qi]*100)} of revenue). `+(OPEX.act[qi]>OPEX.plan[qi]?'Spend is running above plan, so it is worth checking hiring timing and variable comp.':'Spend is at or below plan.');
   }
   if(/operating margin|op margin|operating income|\boi\b|profit/.test(s)){
     return `<b>Operating income ${qn}:</b> $${f1(OI[qi])}M (${pct(OI[qi]/REV[qi]*100)} margin) vs plan $${f1(OIP[qi])}M (${pct(OIP[qi]/PLAN[qi]*100)}). Variance ${sgn(OI[qi]-OIP[qi])}M.`+table(Q.map((x,i)=>[x,f1(OI[i]),f1(OIP[i]),pct(OI[i]/REV[i]*100)]),['Qtr','OI $M','Plan $M','OM %']);
@@ -555,7 +573,7 @@ function ask(q){
   const t=add('b','<span class="dot">●</span> <span class="dot" style="animation-delay:.2s">●</span> <span class="dot" style="animation-delay:.4s">●</span>');
   setTimeout(()=>{t.remove();add('b',answer(q))},550);
 }
-add('b','Hi, I\'m <b>Ana</b> — a demo of the GenAI finance assistant Puneet built. Ask me about the sample P&L below (synthetic data).');
+add('b','Hi, I\'m <b>Ana</b>, a demo of the GenAI finance assistant Puneet built. Ask me about the sample P&L below (synthetic data).');
 document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('chatIn');ask(i.value);i.value=''};
 ['What was total revenue vs plan in Q3?','Why did gross margin miss plan in Q1?','Which segment is lagging in Q2?','Show operating income by quarter','How is opex trending in Q4?','What is the Q4 forecast?'].forEach(p=>{const b=document.createElement('button');b.className='chip text-left';b.textContent=p;b.onclick=()=>ask(p);document.getElementById('suggest').appendChild(b)});
 
@@ -576,17 +594,17 @@ function updateBridge(){
   const out=oi+price+vol+fxI;
   const steps=[['Plan OI',oi,'t'],['Price',price],['Volume',vol],['FX',fxI],['Outlook OI',out,'t']];
   let run=0;const bars=[],cols=[];
-  steps.forEach(s=>{if(s[2]==='t'){bars.push([0,s[1]]);cols.push('#22d3ee');run=s[1]}else{bars.push([run,run+s[1]]);cols.push(s[1]>=0?'#34d399':'#f87171');run+=s[1]}});
+  steps.forEach(s=>{if(s[2]==='t'){bars.push([0,s[1]]);cols.push('#5B6CD6');run=s[1]}else{bars.push([run,run+s[1]]);cols.push(s[1]>=0?'#4E9A86':'#D0607A');run+=s[1]}});
   const data={labels:steps.map(s=>s[0]),datasets:[{data:bars,backgroundColor:cols,borderRadius:6}]};
   if(!bridge){bridge=new Chart($('bridgeChart'),{type:'bar',data,options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>{const v=c.raw;return '$'+(v[1]-v[0]).toFixed(1)+'M'}}}},scales:{x:{grid:{display:false}},y:{grid,title:{display:true,text:'$M'}}}}})}
   else{bridge.data=data;bridge.update()}
   const ok=headroom>=0;
   $('kpiRow').innerHTML=`
-   <div class="panel p-4"><div class="text-xs text-gray-400">Operating margin (plan)</div><div class="text-2xl font-extrabold ${om>=tm?'text-em':'text-am'}">${om.toFixed(1)}%</div><div class="text-[11px] text-gray-500">target ${tm}%</div></div>
-   <div class="panel p-4"><div class="text-xs text-gray-400">Opex headroom to target</div><div class="text-2xl font-extrabold ${ok?'text-em':'text-red-400'}">${headroom>=0?'+':''}$${headroom.toFixed(1)}M</div><div class="text-[11px] text-gray-500">affordable opex $${affordOpex.toFixed(1)}M</div></div>
-   <div class="panel p-4"><div class="text-xs text-gray-400">Affordable headcount ${ok?'adds':'reduction'}</div><div class="text-2xl font-extrabold ${ok?'text-cy':'text-red-400'}">${heads>=0?'+':''}${heads}</div><div class="text-[11px] text-gray-500">at $${lc}K loaded cost</div></div>`;
+   <div class="panel p-4"><div class="text-xs text-slate">Operating margin (plan)</div><div class="text-2xl font-extrabold ${om>=tm?'text-em':'text-am'}">${om.toFixed(1)}%</div><div class="text-[11px] text-slate/80">target ${tm}%</div></div>
+   <div class="panel p-4"><div class="text-xs text-slate">Opex headroom to target</div><div class="text-2xl font-extrabold ${ok?'text-em':'text-rose'}">${headroom>=0?'+':''}$${headroom.toFixed(1)}M</div><div class="text-[11px] text-slate/80">affordable opex $${affordOpex.toFixed(1)}M</div></div>
+   <div class="panel p-4"><div class="text-xs text-slate">Affordable headcount ${ok?'adds':'reduction'}</div><div class="text-2xl font-extrabold ${ok?'text-cyd':'text-rose'}">${heads>=0?'+':''}${heads}</div><div class="text-[11px] text-slate/80">at $${lc}K loaded cost</div></div>`;
   const delta=out-oi;
-  $('insight').innerHTML=`<span class="text-cy font-semibold">Read-out:</span> At $${rev}M revenue and ${gm}% gross margin, holding opex at ${ox}% yields ${om.toFixed(1)}% operating margin — ${ok?`<b class="text-em">${Math.abs(heads)} heads of capacity</b> above the ${tm}% target`:`<b class="text-red-400">${Math.abs(heads)} heads over</b> what the ${tm}% target can afford`}. Combined price, volume and FX moves change operating income by <b>${delta>=0?'+':''}$${delta.toFixed(1)}M</b> (${(delta/rev*100).toFixed(1)} pts of revenue), so I'd ${delta<0?'hold hiring until the shortfall is covered by mix or cost actions':'phase hiring to the upside while watching volume risk'}.`;
+  $('insight').innerHTML=`<span class="text-cyd font-semibold">Read-out:</span> At $${rev}M revenue and ${gm}% gross margin, holding opex at ${ox}% yields ${om.toFixed(1)}% operating margin: ${ok?`<b class="text-em">${Math.abs(heads)} heads of capacity</b> above the ${tm}% target`:`<b class="text-rose">${Math.abs(heads)} heads over</b> what the ${tm}% target can afford`}. Combined price, volume and FX moves change operating income by <b>${delta>=0?'+':''}$${delta.toFixed(1)}M</b> (${(delta/rev*100).toFixed(1)} pts of revenue), so I'd ${delta<0?'hold hiring until the shortfall is covered by mix or cost actions':'phase hiring to the upside while watching volume risk'}.`;
 }
 ['rev','gm','ox','tm','lc','pr','vo','fx'].forEach(id=>$(id).oninput=updateBridge);
 updateBridge();
@@ -624,7 +642,7 @@ function ctStat(key,t,e){
   const curA=off+mtdA,curF=off+mtdF,endF=off+monthF,land=off+mtdA+rem;
   return{P,mtdA,mtdF,monthF,curA,curF,endF,land,vr:(curA/curF-1)*100,lv:(land/endF-1)*100};
 }
-function ctColor(v){return v>2?'#34d399':v<-2?'#f87171':'#fbbf24'}
+function ctColor(v){return v>2?'#4E9A86':v<-2?'#D0607A':'#D9893B'}
 function ctInsights(t,e){
   const S={},S0={};Object.keys(CT_M).forEach(k=>{S[k]=ctStat(k,t,e);S0[k]=ctStat(k,t,0)});
   const rd=CT_N-t,out=[],r=S.revenue,gap=r.land-r.endF;
@@ -659,12 +677,12 @@ function ctRender(){
   $('ctExpVal').textContent=e?'+'+(e*100).toFixed(0)+'%':'off';
   // KPI cards
   $('ctKpis').innerHTML=Object.keys(CT_M).map(k=>{
-    const s=ctStat(k,t,e),mm=CT_M[k],c=mm.level?(Math.abs(s.vr)>3?'#fbbf24':'#34d399'):ctColor(s.vr),cl=mm.level?(Math.abs(s.lv)>3?'#fbbf24':'#34d399'):ctColor(s.lv);
-    return `<div class="panel p-4 cursor-pointer transition ${k===key?'border-cy':''}" style="${k===key?'border-color:#22d3ee':''}" data-k="${k}">
-      <div class="flex justify-between text-xs text-gray-400"><span>${mm.name}${mm.level?' (level)':' MTD'}</span><span class="mono" style="color:${c}">${sgn(s.vr)}% vs fcst</span></div>
-      <div class="text-2xl font-extrabold text-white mt-1">$${s.curA.toFixed(1)}M</div>
-      <div class="text-[11px] text-gray-500 mono">forecast $${s.curF.toFixed(1)}M</div>
-      <div class="text-xs mt-2 border-t border-line pt-2 text-gray-400">${mm.level?'Month-end':'Landing'} <span class="text-gray-200 font-semibold">$${s.land.toFixed(1)}M</span> <span style="color:${cl}">(${sgn(s.lv)}% vs $${s.endF.toFixed(1)}M)</span></div></div>`}).join('');
+    const s=ctStat(k,t,e),mm=CT_M[k],c=mm.level?(Math.abs(s.vr)>3?'#D9893B':'#4E9A86'):ctColor(s.vr),cl=mm.level?(Math.abs(s.lv)>3?'#D9893B':'#4E9A86'):ctColor(s.lv);
+    return `<div class="panel p-4 cursor-pointer transition ${k===key?'border-cy':''}" style="${k===key?'border-color:#5B6CD6':''}" data-k="${k}">
+      <div class="flex justify-between text-xs text-slate"><span>${mm.name}${mm.level?' (level)':' MTD'}</span><span class="mono" style="color:${c}">${sgn(s.vr)}% vs fcst</span></div>
+      <div class="text-2xl font-extrabold text-ink mt-1">$${s.curA.toFixed(1)}M</div>
+      <div class="text-[11px] text-slate/80 mono">forecast $${s.curF.toFixed(1)}M</div>
+      <div class="text-xs mt-2 border-t border-line pt-2 text-slate">${mm.level?'Month-end':'Landing'} <span class="text-ink font-semibold">$${s.land.toFixed(1)}M</span> <span style="color:${cl}">(${sgn(s.lv)}% vs $${s.endF.toFixed(1)}M)</span></div></div>`}).join('');
   document.querySelectorAll('#ctKpis [data-k]').forEach(el=>el.onclick=()=>{ctSel=el.dataset.k;ctRender()});
   // chart
   $('ctTitle').textContent=m.name+' · '+(ctView==='cum'?(m.level?'daily backlog level':'cumulative month-to-date'):(m.level?'daily net change (orders − shipments)':'daily'))+' vs forecast ($M)';
@@ -674,15 +692,15 @@ function ctRender(){
     c=off;const aC=m.A.map((v,i)=>i<t?(c+=v):null);
     const pC=Array(CT_N).fill(null);pC[t-1]=aC[t-1];let run=aC[t-1];for(let i=t;i<CT_N;i++){run+=st.P[i];pC[i]=run}
     datasets=[
-      {label:'Forecast',data:fC,borderColor:'#94a3b8',borderWidth:2,pointRadius:0,tension:.25,type:'line'},
-      {label:'Actual',data:aC,borderColor:'#22d3ee',backgroundColor:'rgba(34,211,238,.15)',fill:true,borderWidth:3,pointRadius:2,tension:.25,type:'line'},
-      {label:e?'Projection (with lever)':'Projection (current pace)',data:pC,borderColor:'#fbbf24',borderDash:[6,4],borderWidth:2.5,pointRadius:0,tension:.25,type:'line'}];
+      {label:'Forecast',data:fC,borderColor:'#9AA4BA',borderWidth:2,pointRadius:0,tension:.25,type:'line'},
+      {label:'Actual',data:aC,borderColor:'#5B6CD6',backgroundColor:'rgba(91,108,214,.15)',fill:true,borderWidth:3,pointRadius:2,tension:.25,type:'line'},
+      {label:e?'Projection (with lever)':'Projection (current pace)',data:pC,borderColor:'#D9893B',borderDash:[6,4],borderWidth:2.5,pointRadius:0,tension:.25,type:'line'}];
   }else{
     const aD=m.A.map((v,i)=>i<t?v:null),pD=st.P.map(v=>v===null?null:v);
     datasets=[
-      {label:'Actual',data:aD,backgroundColor:'rgba(34,211,238,.85)',borderRadius:4,type:'bar'},
-      {label:'Projected',data:pD,backgroundColor:'rgba(251,191,36,.35)',borderRadius:4,type:'bar'},
-      {label:'Forecast',data:m.F,borderColor:'#94a3b8',borderWidth:2,pointRadius:2,tension:.2,type:'line'}];
+      {label:'Actual',data:aD,backgroundColor:'rgba(91,108,214,.85)',borderRadius:4,type:'bar'},
+      {label:'Projected',data:pD,backgroundColor:'rgba(217,137,59,.35)',borderRadius:4,type:'bar'},
+      {label:'Forecast',data:m.F,borderColor:'#9AA4BA',borderWidth:2,pointRadius:2,tension:.2,type:'line'}];
   }
   const cfg={labels:CT_LBL,datasets};
   if(ctChart)ctChart.destroy();
@@ -691,19 +709,19 @@ function ctRender(){
   $('ctHeatTitle').textContent='Daily variance vs forecast · '+m.name+(m.level?' (level)':'')+' · tap-hover a cell for detail';
   let cA=off,cF=off;
   $('ctHeat').innerHTML=CT_LBL.map((l,i)=>{
-    if(i>=t)return `<div class="flex-1 h-8 rounded bg-ink border border-line" title="${l}: upcoming"></div>`;
+    if(i>=t)return `<div class="flex-1 h-8 rounded bg-paper border border-line" title="${l}: upcoming"></div>`;
     cA+=m.A[i];cF+=m.F[i];
     const v=m.level?(cA/cF-1)*100:(m.A[i]/m.F[i]-1)*100;
     return `<div class="flex-1 h-8 rounded" style="background:${ctColor(v)};opacity:${Math.min(1,.45+Math.abs(v)/12)}" title="${l}: ${sgn(v)}% vs forecast"></div>`}).join('');
   // insights
-  const I=ctInsights(t,e),cs={risk:['#f87171','RISK'],watch:['#fbbf24','WATCH'],good:['#34d399','ON TRACK']};
+  const I=ctInsights(t,e),cs={risk:['#D0607A','RISK'],watch:['#D9893B','WATCH'],good:['#4E9A86','ON TRACK']};
   const nr=I.out.filter(x=>x.sev==='risk').length;
   $('ctInsTag').textContent=CT_LBL[t-1]+' · '+nr+' risk'+(nr===1?'':'s')+' flagged';
   $('ctInsights').innerHTML=I.out.map(x=>`<div class="panel p-5 space-y-2" style="border-left:3px solid ${cs[x.sev][0]}">
-    <div class="flex justify-between items-center"><span class="text-[11px] mono text-gray-400">${x.tag}</span><span class="text-[10px] font-bold px-2 py-0.5 rounded" style="color:${cs[x.sev][0]};background:${cs[x.sev][0]}22">${cs[x.sev][1]}</span></div>
-    <div class="text-white font-semibold text-sm">${x.title}</div>
-    <div class="text-xs text-gray-400 leading-relaxed">${x.body}</div>
-    <div class="text-xs text-gray-200 leading-relaxed pt-2 border-t border-line"><span class="text-cy font-semibold">Action:</span> ${x.act}</div></div>`).join('');
+    <div class="flex justify-between items-center"><span class="text-[11px] mono text-slate">${x.tag}</span><span class="text-[10px] font-bold px-2 py-0.5 rounded" style="color:${cs[x.sev][0]};background:${cs[x.sev][0]}22">${cs[x.sev][1]}</span></div>
+    <div class="text-ink font-semibold text-sm">${x.title}</div>
+    <div class="text-xs text-slate leading-relaxed">${x.body}</div>
+    <div class="text-xs text-ink leading-relaxed pt-2 border-t border-line"><span class="text-cyd font-semibold">Action:</span> ${x.act}</div></div>`).join('');
   window.ctSummary=CT_LBL[t-1]+' (day '+t+'/'+CT_N+') synthetic demo: '+I.out.map(x=>'['+cs[x.sev][1]+'] '+x.title+'. '+x.act).join(' ');
 }
 document.querySelectorAll('#ctViewChips .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#ctViewChips .chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');ctView=b.dataset.v;ctRender()});
@@ -712,28 +730,46 @@ $('ctCopy').onclick=()=>{try{navigator.clipboard.writeText(window.ctSummary);$('
 $('ctDay').value=CT_DAYS.indexOf(20)+1||14;
 ctRender();
 
+/* ---------- tab discoverability ---------- */
+(()=>{
+  const tabs=[...document.querySelectorAll('#tabs .tab')],hint=document.getElementById('tabHint');
+  let i=0,timer=null,done=false,visible=false;
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const step=()=>{
+    if(done||!visible)return;
+    const idle=tabs.filter(t=>!t.classList.contains('active'));
+    if(!idle.length)return;
+    const t=idle[i%idle.length];i++;
+    t.classList.remove('nudge');void t.offsetWidth;t.classList.add('nudge');
+  };
+  const stop=()=>{done=true;clearInterval(timer);tabs.forEach(t=>t.classList.remove('nudge'));if(hint)hint.classList.add('gone')};
+  tabs.forEach(t=>{t.addEventListener('click',stop);t.addEventListener('animationend',()=>t.classList.remove('nudge'))});
+  if(reduce)return;
+  new IntersectionObserver(es=>es.forEach(e=>{visible=e.isIntersecting;if(visible&&!timer&&!done){step();timer=setInterval(step,1500)}}),{threshold:.5}).observe(document.getElementById('tabs'));
+})();
+
 /* ---------- SKILLS ---------- */
 const skills=[
- {c:'ai',n:'Machine Learning Forecasting',d:'XGBoost, LightGBM, SARIMAX, Prophet, LSTM for revenue & orders',l:95},
- {c:'ai',n:'GenAI for Finance',d:'Natural-language P&L assistant (Ask Ana), prompt design',l:88},
- {c:'ai',n:'Python & Automation',d:'pandas, scikit-learn, pipelines, RPA / VBA',l:90},
- {c:'fpa',n:'Planning & Forecasting',d:'SPR, rolling forecast, LRP, guidance attainment',l:97},
- {c:'fpa',n:'Hyperion Essbase / Planning Systems',d:'Architecture, Oracle DRM/MDM, HFM; Anaplan PoC',l:92},
- {c:'fpa',n:'Headcount & Margin Modeling',d:'Affordability models linked to P&L guardrails',l:94},
- {c:'data',n:'Microsoft Fabric & Power BI',d:'OneLake, advanced DAX, governed semantic models',l:91},
- {c:'data',n:'Snowflake & SAP CO-PA',d:'Data pipelines for product profitability analytics',l:86},
- {c:'data',n:'TIBCO Spotfire / Qlik',d:'Self-service executive dashboards',l:88},
- {c:'lead',n:'CFO-Level Communication',d:'Management reporting package, executive storytelling',l:95},
- {c:'lead',n:'Transformation Leadership',d:'Ignite Finance Transformation, change & adoption',l:90},
- {c:'lead',n:'Team Building & Coaching',d:'Global FP&A teams, upskilling analysts on data/AI',l:90}
+ {c:'ai',n:'ML Orders & Revenue Forecasting',d:'XGBoost, LightGBM, SARIMAX, Prophet, LSTM predictive models',l:95},
+ {c:'ai',n:'GenAI for Finance',d:'Ask Ana assistant, natural-language queries, automated narratives',l:88},
+ {c:'ai',n:'Python & Automation',d:'pandas, scikit-learn, RPA (Blue Prism, UiPath), VBA',l:90},
+ {c:'fpa',n:'Management Reporting & Analysis',d:'CFO reporting package, actual vs plan vs forecast, P&L variance, PVCM',l:95},
+ {c:'fpa',n:'Oracle Planning Systems',d:'Hyperion Essbase metadata, HFM, DRM; Oracle EPM Cloud PoC',l:92},
+ {c:'fpa',n:'Forecasting & Planning Support',d:'Automated planning cycles, guidance tracking, headcount affordability',l:90},
+ {c:'data',n:'Microsoft Fabric & Power BI',d:'OneLake, Lakehouse, advanced DAX, governed semantic models',l:91},
+ {c:'data',n:'Snowflake & Data Modeling',d:'Finance data models built with IT; profitability data model',l:88},
+ {c:'data',n:'Executive Dashboards',d:'Revenue Control Tower; CFO dashboards in Power BI and Spotfire',l:92},
+ {c:'lead',n:'Finance Transformation',d:'Ignite program, process redesign, automated reconciliations',l:90},
+ {c:'lead',n:'Stakeholder Partnership',d:'CFO staff, business units and IT',l:92},
+ {c:'lead',n:'Team Guidance',d:'Reporting, BI and analytics specialists; hands-on mentoring',l:88}
 ];
-const col={ai:'#22d3ee',fpa:'#34d399',data:'#fbbf24',lead:'#a78bfa'};
+const col={ai:'#5B6CD6',fpa:'#4E9A86',data:'#D9893B',lead:'#8E7CC3'};
 function renderSkills(f){
-  $('skillGrid').innerHTML=skills.filter(s=>f==='all'||s.c===f).map(s=>`<div class="panel p-4"><div class="flex justify-between items-center"><div class="text-white font-semibold text-sm">${s.n}</div><span class="mono text-xs" style="color:${col[s.c]}">${s.l}</span></div><div class="text-xs text-gray-400 mt-1">${s.d}</div><div class="h-1.5 bg-ink rounded mt-3"><div class="h-1.5 rounded" style="width:${s.l}%;background:${col[s.c]}"></div></div></div>`).join('');
+  $('skillGrid').innerHTML=skills.filter(s=>f==='all'||s.c===f).map(s=>`<div class="panel p-4"><div class="flex justify-between items-center"><div class="text-ink font-semibold text-sm">${s.n}</div><span class="mono text-xs" style="color:${col[s.c]}">${s.l}</span></div><div class="text-xs text-slate mt-1">${s.d}</div><div class="h-1.5 bg-paper rounded mt-3"><div class="h-1.5 rounded" style="width:${s.l}%;background:${col[s.c]}"></div></div></div>`).join('');
 }
 renderSkills('all');
 document.querySelectorAll('#skillFilter .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#skillFilter .chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderSkills(b.dataset.f)});
-new Chart($('radar'),{type:'radar',data:{labels:['FP&A & Planning','AI / ML','Data & BI','Planning Systems','Leadership','Storytelling'],datasets:[{label:'Self-assessed depth',data:[97,92,90,92,92,95],backgroundColor:'rgba(34,211,238,.18)',borderColor:'#22d3ee',pointBackgroundColor:'#34d399',borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{r:{min:60,max:100,grid:{color:'rgba(55,65,81,.5)'},angleLines:{color:'rgba(55,65,81,.5)'},pointLabels:{color:'#cbd5e1',font:{size:11}},ticks:{display:false}}}}});
+new Chart($('radar'),{type:'radar',data:{labels:['Finance & Reporting','AI / ML','Data & BI','Planning Systems','Transformation','Storytelling'],datasets:[{label:'Self-assessed depth',data:[95,92,91,92,90,94],backgroundColor:'rgba(91,108,214,.18)',borderColor:'#5B6CD6',pointBackgroundColor:'#4E9A86',borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{r:{min:60,max:100,grid:{color:'rgba(31,42,68,.12)'},angleLines:{color:'rgba(31,42,68,.12)'},pointLabels:{color:'#1F2A44',font:{size:11}},ticks:{display:false}}}}});
 </script>
 </body>
 </html>
