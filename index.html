@@ -38,8 +38,7 @@ input[type=text],#chatIn{color:var(--ink)}
 .tab:active{transform:translateY(0)}
 @keyframes tabNudge{0%,100%{transform:none;box-shadow:0 0 0 0 rgba(91,108,214,0);border-color:var(--line)}35%{transform:translateY(-3px);box-shadow:0 0 0 6px rgba(91,108,214,.18);border-color:#9AA6EA;color:var(--peri-deep)}}
 .tab.nudge{animation:tabNudge 1.3s ease-in-out}
-.tab-ext{background:var(--peri);color:#fff;border-color:var(--peri);text-decoration:none}
-.tab-ext:not(.active):hover{background:var(--peri-deep);color:#fff;border-color:var(--peri-deep)}
+
 @keyframes tapHint{0%,60%,100%{transform:translate(0,0) scale(1)}30%{transform:translate(2px,2px) scale(.88)}}
 #tabHint svg{animation:tapHint 1.6s ease-in-out infinite;transform-origin:30% 30%}
 #tabHint{transition:opacity .3s,height .3s,margin .3s}
@@ -178,13 +177,13 @@ canvas{max-width:100%}
       <p class="text-slate mt-3 text-sm">Four working demos that run live in your browser. They use <span class="text-ink font-semibold">synthetic, illustrative data</span> (no company information) to show how I combine financial reasoning with ML and analytics. Tab 5 opens <span class="text-ink font-semibold">Live Financial Insights</span>, a full dashboard built on a listed company's public data.</p>
     </div>
 
-    <div id="tabHint" class="flex items-center gap-2 mb-3 text-sm font-semibold text-cyd"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 shrink-0" aria-hidden="true"><path d="M14 4.1 12 6"/><path d="m5.1 8-2.9-.8"/><path d="m6 12-1.9 2"/><path d="M7.2 2.2 8 5.1"/><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg>Click any tab below to try the live demos · tab 5 opens the full dashboard</div>
+    <div id="tabHint" class="flex items-center gap-2 mb-3 text-sm font-semibold text-cyd"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 shrink-0" aria-hidden="true"><path d="M14 4.1 12 6"/><path d="m5.1 8-2.9-.8"/><path d="m6 12-1.9 2"/><path d="M7.2 2.2 8 5.1"/><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg>Click any tab below to switch between the five live demos</div>
     <div class="flex flex-wrap gap-2 mb-6" id="tabs">
       <button class="tab active" data-tab="t1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg>1 · Forecast Lab</button>
       <button class="tab" data-tab="t2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>2 · Ask Ana (GenAI demo)</button>
       <button class="tab" data-tab="t3"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>3 · Margin Bridge & Headcount Affordability</button>
       <button class="tab" data-tab="t4"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>4 · Month Tracker (CFO Control Tower)</button>
-      <a class="tab tab-ext inline-block" href="https://finacepoweredbyai.github.io/AmGenFinance/" target="_blank" rel="noopener" title="Opens the live dashboard in a new tab"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg>5 · Live Financial Insights<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-3.5 h-3.5 ml-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      <button class="tab" data-link="https://finacepoweredbyai.github.io/AmGenFinance/" title="Opens the full Live Financial Insights dashboard"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 inline-block w-4 h-4 mr-1.5 -mt-0.5 align-middle" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg>5 · Live Financial Insights</button>
     </div>
 
     <!-- TAB 1 -->
@@ -484,6 +483,7 @@ document.querySelectorAll('[data-count]').forEach(el=>{
 });
 
 /* ---------- tabs ---------- */
+document.querySelectorAll('#tabs .tab[data-link]').forEach(b=>b.onclick=()=>window.open(b.dataset.link,'_blank','noopener'));
 document.querySelectorAll('#tabs .tab[data-tab]').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('#tabs .tab[data-tab]').forEach(x=>x.classList.remove('active'));b.classList.add('active');
   document.querySelectorAll('.tabpane').forEach(p=>p.classList.add('hidden'));
